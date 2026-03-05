@@ -918,7 +918,7 @@ class BulkMetadataEditor_View_Helper_BulkEdit extends Zend_View_Helper_Abstract
 								'item' => $itemTitle,
 								'field' => __($element->name),
 								'old' => $eText->text,
-								'new' => implode($strings, '<br>'),
+								'new' => implode('<br>', $strings),
 							);
 
 							if ($perform) {
